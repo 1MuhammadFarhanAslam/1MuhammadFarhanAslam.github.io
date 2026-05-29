@@ -1,0 +1,705 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 6rem 0 4rem;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(168, 72, 50, 0.2), transparent 24%),
+    linear-gradient(135deg, #191f27 0%, #222933 58%, #141920 100%);
+  color: #f8fafc;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.animateRise {
+  animation: riseIn 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animateFloat {
+  animation:
+    riseIn 900ms 160ms cubic-bezier(0.22, 1, 0.36, 1) both,
+    drift 6s 1.2s ease-in-out infinite;
+}
+
+.animateSection {
+  animation: riseIn 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.fadeCard {
+  animation: fadeCardIn 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.aboutGrid > :nth-child(2),
+.capabilityGrid > :nth-child(2),
+.projectGrid > :nth-child(2),
+.processGrid > :nth-child(2),
+.repoGrid > :nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.aboutGrid > :nth-child(3),
+.capabilityGrid > :nth-child(3),
+.projectGrid > :nth-child(3),
+.processGrid > :nth-child(3),
+.repoGrid > :nth-child(3) {
+  animation-delay: 220ms;
+}
+
+.capabilityGrid > :nth-child(4),
+.repoGrid > :nth-child(4) {
+  animation-delay: 320ms;
+}
+
+.capabilityGrid > :nth-child(5),
+.repoGrid > :nth-child(5) {
+  animation-delay: 420ms;
+}
+
+.capabilityGrid > :nth-child(6),
+.repoGrid > :nth-child(6) {
+  animation-delay: 520ms;
+}
+
+.heroGlow {
+  position: absolute;
+  inset: -20% -10% auto;
+  height: 32rem;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(168, 72, 50, 0.24), transparent 32%),
+    radial-gradient(circle at 76% 28%, rgba(255, 255, 255, 0.07), transparent 22%),
+    radial-gradient(circle at 50% 60%, rgba(201, 106, 84, 0.12), transparent 34%);
+  filter: blur(26px);
+  pointer-events: none;
+}
+
+.heroGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.9fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.heroCopy {
+  max-width: 42rem;
+}
+
+.badgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.badge,
+.badgeSecondary {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge {
+  background: rgba(255, 250, 244, 0.1);
+  border: 1px solid rgba(255, 250, 244, 0.22);
+  color: #f8fafc;
+}
+
+.badgeSecondary {
+  background: rgba(168, 72, 50, 0.2);
+  border: 1px solid rgba(168, 72, 50, 0.28);
+  color: #f2d2ca;
+}
+
+.title {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+  font-weight: 700;
+  color: #f2d2ca;
+  margin-bottom: 1rem;
+}
+
+.description {
+  max-width: 38rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(248, 250, 252, 0.9);
+  margin-bottom: 1.5rem;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.primaryButton,
+.secondaryButton,
+.contactActions :global(.button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.secondaryButton {
+  color: #18202a;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 1rem;
+}
+
+.highlightItem {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  color: rgba(248, 250, 252, 0.9);
+  font-size: 0.96rem;
+}
+
+.highlightItem svg {
+  flex: 0 0 auto;
+  margin-top: 0.1rem;
+  color: #f2d2ca;
+}
+
+.heroPanel {
+  position: relative;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: #fffaf4;
+  border: 1px solid rgba(24, 32, 42, 0.12);
+  box-shadow: 0 18px 40px rgba(17, 24, 39, 0.16);
+  color: #18202a;
+}
+
+.panelTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.85rem;
+}
+
+.panelLabel,
+.panelStatus {
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(24, 32, 42, 0.14);
+}
+
+.panelLabel {
+  color: #4d5966;
+}
+
+.panelStatus {
+  color: #7a3121;
+  background: rgba(168, 72, 50, 0.08);
+}
+
+.panelName {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.panelRole {
+  color: #4d5966;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.panelNote {
+  margin: 0 0 1.2rem;
+  color: #2a3641;
+  line-height: 1.75;
+  font-size: 0.98rem;
+}
+
+.panelMetrics {
+  display: grid;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.panelMetrics div {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  background: #f7efe6;
+  border: 1px solid rgba(24, 32, 42, 0.08);
+}
+
+.panelMetrics strong {
+  font-size: 1rem;
+  color: #7a3121;
+}
+
+.panelMetrics span {
+  color: #4d5966;
+  font-size: 0.92rem;
+}
+
+.panelStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.panelStack span,
+.metricRow span {
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  background: #f2e8db;
+  border: 1px solid rgba(24, 32, 42, 0.08);
+  font-size: 0.88rem;
+  color: #2a3641;
+}
+
+.section {
+  padding: 2rem 0 4.5rem;
+}
+
+.githubShell {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.githubLayout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.95fr) minmax(0, 1.6fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.githubProfileCard,
+.repoCard,
+.repoFallback {
+  border-radius: 1.35rem;
+  border: 1px solid rgba(24, 32, 42, 0.1);
+  background: #fffaf4;
+  box-shadow: 0 14px 32px rgba(24, 32, 42, 0.06);
+}
+
+.githubProfileCard {
+  padding: 1.5rem;
+  position: sticky;
+  top: 5.75rem;
+}
+
+.githubCardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.githubName {
+  margin: 0.2rem 0 0;
+  font-size: 1.7rem;
+}
+
+.githubBio {
+  color: #2a3641;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.githubMeta {
+  display: grid;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+
+.githubMeta span,
+.repoMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #4d5966;
+  font-size: 0.92rem;
+}
+
+.githubStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.githubStats div {
+  padding: 0.9rem 0.8rem;
+  border-radius: 1rem;
+  background: #f7efe6;
+  border: 1px solid rgba(24, 32, 42, 0.08);
+}
+
+.githubStats strong {
+  display: block;
+  color: #7a3121;
+  font-size: 1.2rem;
+  margin-bottom: 0.2rem;
+}
+
+.githubStats span {
+  color: #4d5966;
+  font-size: 0.88rem;
+}
+
+.githubActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.repoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.repoCard,
+.repoFallback {
+  padding: 1.35rem;
+}
+
+.repoHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 0.8rem;
+}
+
+.repoHeader h3,
+.repoFallback h3 {
+  margin: 0;
+  font-size: 1.18rem;
+}
+
+.repoLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  color: #7a3121;
+  background: #f7efe6;
+}
+
+.repoCard p,
+.repoFallback p {
+  color: #4d5966;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.repoMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.repoFooter {
+  display: flex;
+}
+
+.repoFooter span {
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  background: #f2e8db;
+  border: 1px solid rgba(24, 32, 42, 0.08);
+  font-size: 0.88rem;
+  color: #2a3641;
+}
+
+.repoCardLoading {
+  min-height: 220px;
+  background:
+    linear-gradient(110deg, rgba(255, 250, 244, 0.92) 30%, rgba(247, 239, 230, 0.55) 45%, rgba(255, 250, 244, 0.92) 60%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+.sectionHeading {
+  max-width: 42rem;
+  margin-bottom: 1.8rem;
+}
+
+.sectionEyebrow {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  color: #7a3121;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  letter-spacing: -0.04em;
+  margin-bottom: 0.6rem;
+}
+
+.sectionDescription {
+  color: #4d5966;
+  line-height: 1.8;
+}
+
+.aboutGrid,
+.capabilityGrid,
+.projectGrid,
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.aboutCard,
+.capabilityCard,
+.projectCard,
+.processCard,
+.contactCard {
+  border-radius: 1.3rem;
+  border: 1px solid rgba(24, 32, 42, 0.1);
+  background: #fffaf4;
+  box-shadow: 0 14px 32px rgba(24, 32, 42, 0.06);
+}
+
+.aboutCard,
+.capabilityCard,
+.projectCard,
+.processCard {
+  padding: 1.35rem;
+}
+
+.aboutCard svg,
+.capabilityIcon svg {
+  color: #a84832;
+}
+
+.aboutCard h3,
+.capabilityCard h3,
+.projectCard h3,
+.processCard h3 {
+  margin-top: 0.8rem;
+  margin-bottom: 0.55rem;
+  font-size: 1.2rem;
+}
+
+.aboutCard p,
+.capabilityCard p,
+.projectCard p,
+.processCard p {
+  color: #4d5966;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.capabilityCard {
+  min-height: 100%;
+}
+
+.capabilityIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  background: #f7efe6;
+  border: 1px solid rgba(168, 72, 50, 0.14);
+}
+
+.projectEyebrow {
+  color: #7a3121;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.85rem;
+}
+
+.metricRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.processStep {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  background: #f7efe6;
+  border: 1px solid rgba(168, 72, 50, 0.16);
+  color: #7a3121;
+  font-weight: 800;
+}
+
+.contactCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #1b2129, #242d38);
+  border-color: rgba(17, 24, 39, 0.15);
+  color: #f8fafc;
+}
+
+.contactTitle {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin-bottom: 0.7rem;
+  letter-spacing: -0.04em;
+}
+
+.contactText {
+  color: rgba(248, 250, 252, 0.88);
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.contactActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  justify-content: center;
+}
+
+@media screen and (max-width: 996px) {
+  .hero {
+    padding-top: 4rem;
+  }
+
+  .heroGrid,
+  .githubLayout,
+  .aboutGrid,
+  .capabilityGrid,
+  .projectGrid,
+  .processGrid,
+  .contactCard {
+    grid-template-columns: 1fr;
+  }
+
+  .repoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .contactActions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .githubProfileCard {
+    position: static;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .hero {
+    padding: 3rem 0 2.5rem;
+  }
+
+  .title {
+    font-size: clamp(2.6rem, 16vw, 4rem);
+  }
+
+  .buttonRow,
+  .contactActions,
+  .githubActions {
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton,
+  .contactActions :global(.button),
+  .githubActions :global(.button) {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .githubStats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animateRise,
+  .animateFloat,
+  .animateSection,
+  .fadeCard,
+  .repoCardLoading {
+    animation: none;
+  }
+}

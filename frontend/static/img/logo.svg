@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Farhan Arain monogram">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="22" x2="176" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="50" y1="28" x2="152" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c8553d"/>
+      <stop offset="1" stop-color="#de7d66"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="88" fill="url(#bg)"/>
+  <circle cx="100" cy="100" r="79" fill="none" stroke="url(#accent)" stroke-width="4"/>
+  <path d="M61 136V64h28c15.5 0 25.5 8.3 25.5 21.2 0 8.9-4.9 15.7-12.8 18.7l15.4 32.1H97.8L84.2 106H74v30H61Zm13-41h13.9c8.3 0 12.9-3.9 12.9-10.6 0-6.6-4.6-10.4-12.8-10.4H74v21Z" fill="#f8fafc"/>
+  <path d="M124 136V64h12.8v27.3h1.3c2.2-5.8 7.2-8.8 14.5-8.8 10.9 0 17.8 7.5 17.8 19.8V136h-12.8V104c0-6.9-3.7-10.8-10.1-10.8-6.6 0-10.7 4.7-10.7 12.1V136H124Z" fill="#f8fafc"/>
+</svg>
